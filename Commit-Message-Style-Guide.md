@@ -19,6 +19,7 @@ The type is contained within the title and can be one of these types:
 * **test:** adding tests, refactoring test; no production code change
 * **chore:** updating build tasks, package manager configs, etc; no production code change
 * **_ISSUE_TYPE_:** merging changes to master branch. ISSUE_TYPE can be any type which is defined above and it should explain purpose of the merging.
+* Follow [release guidelines](https://github.com/natiginfo/Checkpoint/blob/master/RELEASING.md) when making release commit.
 
 ### The Subject
 Subjects should be no greater than 50 characters, should begin with a capital letter and do not end with a period.
